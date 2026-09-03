@@ -1,4 +1,4 @@
-mini-database-engine/
+Relational Database System/
 │
 ├── data/
 │   ├── tables/
